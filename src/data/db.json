@@ -1,0 +1,205 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Apple",
+      "price": 120,
+      "category": "Fruits",
+      "image": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=600",
+      "description": "Fresh and juicy red apples."
+    },
+    {
+      "id": "2",
+      "name": "Banana",
+      "price": 60,
+      "category": "Fruits",
+      "image": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=600",
+      "description": "Fresh sweet bananas."
+    },
+    {
+      "id": "3",
+      "name": "Orange",
+      "price": 80,
+      "category": "Fruits",
+      "image": "https://images.unsplash.com/photo-1547514701-42782101795e?w=600",
+      "description": "Fresh oranges rich in vitamin C."
+    },
+    {
+      "id": "4",
+      "name": "Tomato",
+      "price": 40,
+      "category": "Vegetables",
+      "image": "https://images.unsplash.com/photo-1546094096-0df4bcaaa337?w=600",
+      "description": "Fresh red tomatoes."
+    },
+    {
+      "id": "5",
+      "name": "Potato",
+      "price": 35,
+      "category": "Vegetables",
+      "image": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=600",
+      "description": "Fresh farm potatoes."
+    },
+    {
+      "id": "6",
+      "name": "Carrot",
+      "price": 50,
+      "category": "Vegetables",
+      "image": "https://images.unsplash.com/photo-1445282768818-728615cc910a?w=600",
+      "description": "Fresh and crunchy carrots."
+    },
+    {
+      "id": "7",
+      "name": "Milk",
+      "price": 55,
+      "category": "Dairy",
+      "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?w=600",
+      "description": "Fresh dairy milk."
+    },
+    {
+      "id": "8",
+      "name": "Cheese",
+      "price": 150,
+      "category": "Dairy",
+      "image": "https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?w=600",
+      "description": "Delicious fresh cheese."
+    },
+    {
+      "id": "ECYVIpWgUVo",
+      "name": "BADAM",
+      "price": 300,
+      "category": "Dry Fruits",
+      "image": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=500",
+      "description": "The healthy dry fruits."
+    },
+    {
+      "id": "10",
+      "name": "Bread",
+      "price": 45,
+      "category": "Bakery",
+      "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600",
+      "description": "Fresh bakery bread."
+    },
+    {
+      "id": "11",
+      "name": "Croissant",
+      "price": 70,
+      "category": "Bakery",
+      "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600",
+      "description": "Fresh butter croissant."
+    },
+    {
+      "id": "12",
+      "name": "Chicken",
+      "price": 220,
+      "category": "Meat & Seafood",
+      "image": "https://images.unsplash.com/photo-1604503468506-a8da13d82791?w=600",
+      "description": "Fresh chicken."
+    },
+    {
+      "id": "13",
+      "name": "Fish",
+      "price": 180,
+      "category": "Meat & Seafood",
+      "image": "https://images.unsplash.com/photo-1510130387422-82bed34b37e9?w=600",
+      "description": "Fresh fish."
+    },
+    {
+      "id": "14",
+      "name": "Rice",
+      "price": 65,
+      "category": "Rice & Grains",
+      "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=600",
+      "description": "Quality rice."
+    },
+    {
+      "id": "15",
+      "name": "Wheat",
+      "price": 50,
+      "category": "Rice & Grains",
+      "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=600",
+      "description": "Fresh wheat grains."
+    },
+    {
+      "id": "16",
+      "name": "Sunflower Oil",
+      "price": 140,
+      "category": "Oil & Masala",
+      "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=600",
+      "description": "Cooking sunflower oil."
+    },
+    {
+      "id": "17",
+      "name": "Turmeric Powder",
+      "price": 45,
+      "category": "Oil & Masala",
+      "image": "https://images.unsplash.com/photo-1615485500704-8e990f9900f3?w=600",
+      "description": "Pure turmeric powder."
+    },
+    {
+      "id": "18",
+      "name": "Potato Chips",
+      "price": 30,
+      "category": "Snacks",
+      "image": "https://images.unsplash.com/photo-1566478989037-eec170784d0b?w=600",
+      "description": "Crispy potato chips."
+    },
+    {
+      "id": "19",
+      "name": "Biscuits",
+      "price": 25,
+      "category": "Snacks",
+      "image": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600",
+      "description": "Crunchy biscuits."
+    },
+    {
+      "id": "20",
+      "name": "Orange Juice",
+      "price": 90,
+      "category": "Beverages",
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=600",
+      "description": "Fresh orange juice."
+    },
+    {
+      "id": "21",
+      "name": "Coffee",
+      "price": 120,
+      "category": "Beverages",
+      "image": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=600",
+      "description": "Fresh coffee."
+    },
+    {
+      "id": "23",
+      "name": "Dish Wash",
+      "price": 85,
+      "category": "Household",
+      "image": "https://images.unsplash.com/photo-1585421514738-01798e348b17?w=600",
+      "description": "Dish cleaning liquid."
+    },
+    {
+      "id": "24",
+      "name": "Detergent",
+      "price": 110,
+      "category": "Household",
+      "image": "https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?w=600",
+      "description": "Laundry detergent."
+    }
+  ],
+  "orders": [],
+  "reviews": [
+    {
+      "productId": "1",
+      "name": "goood",
+      "rating": 3,
+      "comment": "good",
+      "date": "12/3/2026",
+      "id": "_iSysXAQkBE"
+    }
+  ],
+  "addresses": [
+    {
+    }
+  ],
+  "users": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
